@@ -1,0 +1,19 @@
+DoR Checklist:
+
+    Clear Description: The user story must be clearly written and understandable.
+    Acceptance Criteria: Acceptance criteria must be defined using Given–When–Then.
+    Priority Assigned: The importance and priority of the user story must be decided.
+    Dependencies Identified: All required dependencies must be identified.
+    Stakeholder Approval: The user story must be reviewed and approved by the concerned stakeholder.
+    Estimation Completed: The development team must estimate the effort required.
+
+DoD Checklist:
+
+    Code Completed: All required development work must be completed.
+    Testing Completed: Unit testing and functional testing must be performed.
+    Acceptance Criteria Satisfied: All acceptance criteria must be successfully fulfilled.
+    Code Reviewed: The completed code must be reviewed by team members.
+    Bugs Fixed: No critical bugs should remain.
+    Documentation Updated: All necessary project documentation must be updated.
+    Code Merged: The completed code must be merged into the main branch.
+    Deployment Completed: The feature must be deployed to the test environment.
