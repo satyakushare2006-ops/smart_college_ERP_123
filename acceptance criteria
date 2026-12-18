@@ -1,0 +1,75 @@
+US-1: Student Registration
+
+    Given: The student is on the registration page.
+    When: The student enters valid details and clicks the register button.
+    Then: The system should create a new student account.
+    And: A registration success message should be displayed.
+
+US-2: Student Login
+
+    Given: The student has an already registered account.
+    When: The student enters correct login credentials.
+    Then: The system should log in the student successfully.
+    And: The student dashboard should be displayed.
+
+US-3: View Upcoming Events
+
+    Given: The student is logged into the system.
+    When: The student opens the upcoming events page.
+    Then: The system should display a list of upcoming events.
+    And: Each event should display its name, date, time, and venue.
+
+US-4: Event Registration
+
+    Given: The student is logged into the system and an event is available.
+    When: The student clicks the register button for that event.
+    Then: The system should record the student's participation.
+    And: A registration confirmation message should be displayed.
+
+US-5: Manage Events
+
+    Given: The admin is logged into the system.
+    When: The admin enters valid event details and submits them.
+    Then: The system should add the new event successfully.
+    And: The event should appear in the upcoming events list.
+
+US-6: Approve Participation
+
+    Given: A student has submitted an event registration request.
+    When: The admin approves the participation request.
+    Then: The student's registration status should change to Approved.
+    And: The updated status should be visible to the student.
+
+US-7: View Participation Reports
+
+    Given: The faculty coordinator is logged into the system.
+    When: The coordinator opens the participation reports section.
+    Then: The system should display student participation details.
+    And: The report should include event names and student information.
+
+US-8: View Activity Summary
+
+    Given: The management member is logged into the system.
+    When: The management member opens the activity summary.
+    Then: The system should display an overall summary of activities.
+    And: Total events and student participation details should be displayed.
+
+DoR Checklist:
+
+    Clear Description: The user story must be clearly written and understandable.
+    Acceptance Criteria: Acceptance criteria must be defined using Given–When–Then.
+    Priority Assigned: The importance and priority of the user story must be decided.
+    Dependencies Identified: All required dependencies must be identified.
+    Stakeholder Approval: The user story must be reviewed and approved by the concerned stakeholder.
+    Estimation Completed: The development team must estimate the effort required.
+
+DoD Checklist:
+
+    Code Completed: All required development work must be completed.
+    Testing Completed: Unit testing and functional testing must be performed.
+    Acceptance Criteria Satisfied: All acceptance criteria must be successfully fulfilled.
+    Code Reviewed: The completed code must be reviewed by team members.
+    Bugs Fixed: No critical bugs should remain.
+    Documentation Updated: All necessary project documentation must be updated.
+    Code Merged: The completed code must be merged into the main branch.
+    Deployment Completed: The feature must be deployed to the test environment.
